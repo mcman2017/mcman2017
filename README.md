@@ -2,7 +2,7 @@
 
 **Enterprise platform architect, builder and operator.** New York City.
 
-I spent twelve years keeping trading systems up on Wall Street, at Fidessa and Tradeweb, and seven more delivering OpenShift and OpenStack platforms for large regulated clients at IBM and Kyndryl. Then I built an AI platform of my own at home, from bare metal: nine nodes of Kubernetes, with a GPU node serving local models.
+I spent twelve years keeping trading systems up on Wall Street, at Fidessa and Tradeweb, and seven more delivering OpenShift and OpenStack platforms for large regulated clients at IBM and Kyndryl. Then I built the Blue Sail Technologies hybrid cloud / AI frontier sandbox and enterprise testing environment, from bare metal: nine nodes of Kubernetes, with a GPU node serving local models.
 
 On 13 December 2026 a fire destroyed it. Everything in Git survived. The write-up, and the first workload rebuilt on AWS, are at **[theclamlife.com](https://theclamlife.com)**.
 
@@ -24,7 +24,7 @@ On 13 December 2026 a fire destroyed it. Everything in Git survived. The write-u
 - **[murray](https://github.com/mcman2017/murray)**: one agent built from several models, evaluated out of sample against single models, with its failures written up.
 - **[security-dashboard](https://github.com/mcman2017/security-dashboard)**: a Headlamp plugin and a small backend that run Trivy scans as cluster jobs.
 
-Most of the lab's code is in private repositories: the cluster, its secrets platform, its GitOps tree and the LLM gateway. The site describes them, and I am glad to walk through any of them on a call.
+Most of the Blue Sail Technologies code is in private repositories: the cluster, its secrets platform, its GitOps tree and the LLM gateway. The site describes them, and I am glad to walk through any of them on a call.
 
 ## How I work
 
