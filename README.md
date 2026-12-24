@@ -2,9 +2,9 @@
 
 **Infrastructure and Platform Engineering Lead.** New York City.
 
-I have 20 years running large enterprise distributed systems where downtime costs money. Twelve were on Wall Street, at Fidessa and Tradeweb, keeping trading platforms and client FIX connectivity up. Since 2019, at IBM and Kyndryl, the work has been hybrid cloud for large regulated clients: OpenShift, OpenStack and automation across on-prem data centers, AWS, Azure and Google Cloud.
+I have 20 years running large enterprise distributed systems where downtime costs money. Twelve years were spent on Wall Street, at Fidessa and Tradeweb, keeping trading platforms and client FIX connectivity up. Since 2019, at IBM and Kyndryl, the work has been hybrid cloud for large regulated clients: OpenShift, OpenStack and automation across on-prem data centers, AWS, Azure and Google Cloud.
 
-I prove a technology on my own platform before I deploy it in the enterprise. Since January 2025 that platform has been the Blue Sail Technologies hybrid cloud / AI frontier sandbox and enterprise testing environment. Blue Sail is the AI-native company I founded: hybrid cloud from the start, with a distributed Kubernetes cluster on-prem integrated with AWS, Azure and Google Cloud. The write-up is at **[theclamlife.com](https://theclamlife.com)**.
+I build and test solutions in my own secure infrastructure sandbox before deploying them to the enterprise: the Blue Sail Technologies hybrid cloud / AI frontier sandbox and enterprise testing environment. I founded Blue Sail Technologies, an AI-native company that has been hybrid cloud from the start: a distributed Kubernetes cluster spanning on-prem to AWS, Azure and Google Cloud. The write-up is at **[theclamlife.com](https://theclamlife.com)**.
 
 ## Start here
 
@@ -35,7 +35,7 @@ I prove a technology on my own platform first, then deploy it in the enterprise.
 ## Background
 
 - **Fidessa**, 2007 to 2015: production support and FIX connectivity for 50+ hosted trading firms, on Unix, with Tcl and Perl.
-- **Tradeweb**, 2015 to 2019: production engineering on Linux. I built Spiderweb, a Node.js and React monitor that emailed clients when their FIX connection went down and took client connection uptime from 70% to 99%, and led a two-year program that moved client connections to SHA-256.
+- **Tradeweb**, 2015 to 2019: production engineering on Linux. I built Spiderweb, a Node.js and React monitor that emailed clients when their FIX connection went down and took client connection uptime from 65% to 99%, and led a two-year program that moved client connections to SHA-256.
 - **Axoni**, 2019: AWS only, at an early-stage blockchain company.
 - **IBM and Kyndryl**, 2019 to now: hybrid cloud for financial-services, healthcare and government clients, with Red Hat Enterprise Linux, OpenShift, OpenStack, Kubernetes, Ansible and Terraform. Firmware automation across 2,000+ servers in 20 OpenStack clusters, and an OpenShift cluster delivered in about an hour where the process took six months or more.
 - **Blue Sail Technologies**, 2025 to now: founder and principal engineer of an AI-native company, run alongside my role at Kyndryl.
