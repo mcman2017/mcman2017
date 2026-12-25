@@ -1,82 +1,45 @@
 # Anthony McAniff
 
-**Senior AI Platform Engineer | NVIDIA DGX SPARK | 8-Node Kubernetes + 16TB Rook-Ceph | Agentic AI**
+**Infrastructure and Platform Engineering Lead.** New York City.
 
-Founder, [Blue Sail Technologies](https://theclamlife.com) — AI infrastructure consulting
+I have 20 years running large enterprise distributed systems where downtime costs money. Twelve years were spent on Wall Street, at Fidessa and Tradeweb, keeping trading platforms and client FIX connectivity up. Since 2019, at IBM and Kyndryl, the work has been hybrid cloud for large regulated clients: OpenShift, OpenStack and automation across on-prem data centers, AWS, Azure and Google Cloud.
 
----
+I build and test solutions in my own secure infrastructure sandbox before deploying them to the enterprise: the Blue Sail Technologies hybrid cloud / AI frontier sandbox and enterprise testing environment. I founded Blue Sail Technologies, an AI-native company that has been hybrid cloud from the start: a distributed Kubernetes cluster spanning on-prem to AWS, Azure and Google Cloud. The write-up is at **[theclamlife.com](https://theclamlife.com)**.
 
-10+ years building production systems across every layer of the stack — from 800-line Perl automation on UNIX, to a 1,000+ line production React/Node.js monitoring platform at Tradeweb, to enterprise Ansible/OpenShift/OpenStack automation at IBM/Kyndryl (air-gapped datacenters, multi-DC patching, self-healing infrastructure), to what I'm building now: an 8-node Kubernetes cluster with an **NVIDIA DGX SPARK running local 30B parameter model inference** and 16TB NVMe Rook-Ceph distributed storage.
+## Start here
 
-I passed **4 of 5 Meta SWE final-round interviews** (both coding, networking, team fit). I adopted agentic AI coding 9 months ago and now build AI-native applications daily with Claude Code.
+| Page | What it is |
+|---|---|
+| [Experience](https://theclamlife.com/experience/) | Twenty years of enterprise work, story by story: the problem, what I built, the result and the stack |
+| [Hybrid cloud](https://theclamlife.com/hybrid-cloud/) | Client data centers joined to AWS, Azure and Google Cloud, and a pilot-light disaster-recovery site on AWS that I failed over and back live |
+| [The platform](https://theclamlife.com/platform/) | A distributed cluster run like production, layer by layer: what ran, why, and what broke |
+| [AI serving](https://theclamlife.com/ai-serving/) | One GPU node, nineteen tenants, and the outage that produced a gateway |
+| [AI engineering](https://theclamlife.com/ai-engineering/) | An open-weight model changed under measurement: an adapter trained overnight behind a gate, one behavior removed from its weights, steering at run time, with the vector database and speech input beside it |
+| [Operators](https://theclamlife.com/operators/) | A Kubernetes operator written by AI coding agents working to my plan, my review and written rules |
+| [How this site runs](https://theclamlife.com/how-this-site-runs/) | One small AWS server that configures itself from Git, with no stored keys |
 
-**I don't just use AI tools — I build and operate AI infrastructure.**
+## Code you can read
 
----
+- **[aws-infra](https://github.com/mcman2017/aws-infra)**: the AWS infrastructure behind the site. CloudFormation, Terraform, Ansible, and GitHub Actions signing in with OIDC.
+- **[theclamlife.com](https://github.com/mcman2017/theclamlife.com)**: the site itself. Every number on it comes from one file, and a checker fails the build on one that does not.
+- **[eddie](https://github.com/mcman2017/eddie)**: a hackathon entry that turns a machine-checked proof into prose a person can read. Its spend governor kept 4,306 model calls under a $10 limit.
+- **[murray](https://github.com/mcman2017/murray)**: one agent built from several models, evaluated out of sample against single models, with its failures written up.
+- **[security-dashboard](https://github.com/mcman2017/security-dashboard)**: a Headlamp plugin and a small backend that run Trivy scans as cluster jobs.
 
-### What I'm Running
+Most of Blue Sail's code is in private repositories: the cluster, its secrets platform, its GitOps tree, the LLM gateway and the disaster-recovery site. The site describes them, and I am glad to walk through any of them on a call.
 
-**The Cluster:** 8-node Kubernetes on Turing RK1 ARM64 hardware + NVIDIA DGX SPARK as AI worker node. 16TB NVMe Rook-Ceph distributed storage. etcd HA. Helm + Terraform deployments. This is where I build, test, and deploy everything below.
+## How I work
 
-**Hybrid AI Inference:** Local models up to 30B parameters on DGX SPARK for latency-sensitive and private workloads. Cloud APIs (Claude, Gemini, GPT-4o) for general-purpose tasks. Multi-tier inference architecture — the same pattern enterprise AI platform teams build at scale.
+I prove a technology on my own platform first, then deploy it in the enterprise. I plan, review and decide; AI coding agents write most of the code. They work read-only by default, under rules I wrote, and every change to a running system waits for my approval. Bash, Python, Perl, JavaScript and Ansible I write by hand.
 
----
+## Background
 
-### Projects
+- **Fidessa**, 2007 to 2015: production support and FIX connectivity for 50+ hosted trading firms, on Unix, with Tcl and Perl.
+- **Tradeweb**, 2015 to 2019: production engineering on Linux. I built Spiderweb, a Node.js and React monitor that emailed clients when their FIX connection went down and took client connection uptime from 65% to 99%, and led a two-year program that moved client connections to SHA-256.
+- **Axoni**, 2019: AWS only, at an early-stage blockchain company.
+- **IBM and Kyndryl**, 2019 to now: hybrid cloud for financial-services, healthcare and government clients, with Red Hat Enterprise Linux, OpenShift, OpenStack, Kubernetes, Ansible and Terraform. Firmware automation across 2,000+ servers in 20 OpenStack clusters, and an OpenShift cluster delivered in about an hour where the process took six months or more.
+- **Blue Sail Technologies**, 2025 to now: founder and principal engineer of an AI-native company, run alongside my role at Kyndryl.
+- M.S. Computer Science, Stevens Institute of Technology.
+- Six certifications in 2026: four from AWS and two from Google Cloud.
 
-**[Claw Brain](https://github.com/mcman2017/claw-brain)** — TypeScript agentic AI system. Monorepo architecture with dual-storage memory (short-term context + long-term knowledge), MCP tool integration, SMS channel interface, and Kubernetes-native deployment. Real-world agent design patterns: context management, tool orchestration, persistent state across conversations.
-
-**[Asteroids](https://games.theclamlife.com)** — Browser-based game built entirely with agentic AI coding (Claude Code). Demonstrates AI-assisted development workflow from concept to deployed application.
-
-**AI Blog Automation Pipeline** — End-to-end content pipeline: automated research → Gemini API generation → editorial review → publishing. Orchestrated via Helm charts on the K8s cluster. Reference architecture for AI-driven content workflows.
-
-**[n8n Automation Platform](https://n8n.theclamlife.com)** — Self-hosted n8n workflow automation on Kubernetes. Building automated pipelines for content, monitoring, and infrastructure management.
-
-**K8s Deployment Manifests** — Helm charts, Terraform configs, and Kubernetes manifests from the 8-node cluster. Rook-Ceph storage configs, DGX SPARK node integration, workload scheduling patterns.
-
-**Spiderweb** *(Tradeweb, 2018)* — 1,000+ line production React/Node.js real-time FIX connection monitoring tool. Connected to distributed Oracle database with Outlook alerting integration. Monitored client trading feeds for Goldman Sachs, Morgan Stanley, BlackRock, and Wells Fargo. Achieved 99.999% connection uptime.
-
----
-
-### Tech Stack
-
-| Layer | Technologies |
-|-------|-------------|
-| **AI Infrastructure** | NVIDIA DGX SPARK (30B local inference), Claude Code, Anthropic API, Gemini API, OpenAI GPT-4o, MCP, RAG, Qdrant |
-| **Kubernetes** | 8-node K8s (ARM64 + DGX SPARK), Helm, Rook-Ceph (16TB NVMe), etcd HA, OpenShift, ArgoCD, Podman |
-| **Cloud & IaC** | AWS, Azure (AVS, Gov Cloud), GCP, Terraform, Ansible Tower, Pulumi, Red Hat Satellite |
-| **Languages** | TypeScript, Python, JavaScript, React/Next.js, Node.js, Perl, Bash, C++, Java |
-| **Enterprise** | Air-gapped datacenters, Puppet, self-healing infrastructure, HIPAA compliance, CyberArk, quantum-resistant cryptography |
-| **Data** | PostgreSQL, MariaDB, Snowflake, Redshift, Apache Kafka, Oracle, Db2 |
-| **Financial** | FIX protocol, Bloomberg TOMS/ETOMS, low-latency trading systems, DTCC blockchain settlement |
-
----
-
-### Career Arc
-
-```
-2007-2015  Fidessa Trading    → Perl/UNIX, FIX protocol, HFT connections, IPO support (JPM, Deutsche Bank)
-2015-2019  Tradeweb Markets   → VP Production Eng. Built Spiderweb (React/Node.js). Goldman, Morgan Stanley clients
-2019       Axoni              → Blockchain startup (Goldman/JPM-backed). AWS, DTCC clearing
-2019-2024  IBM → Kyndryl      → Enterprise architect. Ansible Tower, OpenShift, OpenStack, air-gapped DCs, 30K+ VMs
-2022       Meta Interviews    → Passed 4/5 final round SWE (coding ✓, coding ✓, networking ✓, team fit ✓)
-2024-now   Blue Sail Tech     → Founded. 8-node K8s + DGX SPARK + 16TB Rook-Ceph. Agentic AI builder
-```
-
-**M.S. Computer Science** — Stevens Institute of Technology | GPA 3.75 | Dean's Honor List
-
----
-
-### Connect
-
-- **Website:** [theclamlife.com](https://theclamlife.com)
-- **Games:** [games.theclamlife.com](https://games.theclamlife.com)
-- **Automation:** [n8n.theclamlife.com](https://n8n.theclamlife.com)
-- **LinkedIn:** [linkedin.com/in/anthony-mcaniff](https://linkedin.com/in/anthony-mcaniff)
-- **Email:** emp2011emp@gmail.com
-
----
-
-*I build infrastructure for AI, and I use AI to build infrastructure.*
-
-*Open to remote Senior AI Platform Engineer, AI Infrastructure, and Staff Infrastructure roles.*
+[LinkedIn](https://www.linkedin.com/in/anthony-mcaniff/) · [Resume](https://theclamlife.com/resume/)
